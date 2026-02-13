@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Valentine 💕</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500;1,600&family=Dancing+Script:wght@600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background particle canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Foreground FX canvas (cursor trail, bursts, celebration) -->
+  <canvas id="fxCanvas"></canvas>
+
+  <!-- Custom heart cursor -->
+  <div id="cur"></div>
+
+  <div id="page">
+
+    <!-- ══ HERO SECTION ══ -->
+    <section id="hero">
+
+      <!-- Polaroid photo zones (left & right) — filled by JS -->
+      <div class="polaroid-zone left"  id="pz-hero-l"></div>
+      <div class="polaroid-zone right" id="pz-hero-r"></div>
+
+      <!--
+        ✏️ EDIT BELOW:
+        Change "a little something made just for you…" to your own subtitle.
+        Change the tagline and date as you like.
+      -->
+      <p class="hero-for">To my beautiful angel, happy</p>
+
+      <h1 class="hero-title">
+        Valentine's<br>
+        <span>Day</span>
+      </h1>
+
+      <p class="hero-tagline">
+        Every single day I get to spend with you<br>
+        feels like the luckiest day of my life.
+      </p>
+
+      <p class="hero-date">February 14th &nbsp;·&nbsp; 2026</p>
+
+      <div class="scroll-arrow">
+        <p>scroll down</p>
+        <div class="arrow-line"></div>
+      </div>
+    </section>
+
+    <!-- ══ PHOTO SECTION ══ -->
+    <section id="photo-sec">
+
+      <div class="polaroid-zone left"  id="pz-photo-l"></div>
+      <div class="polaroid-zone right" id="pz-photo-r"></div>
+
+      <!--
+        ✏️ EDIT: Change "us ♥" to whatever label you want above the heart photo.
+      -->
+      <p class="section-label vis" id="pl">us ♥</p>
+
+      <!-- ✏️ EDIT: Replace YOUR_MAIN_PHOTO_URL with your actual image URL -->
+      <div class="heart-frame-wrap vis" id="hfw">
+        <div class="heart-frame">
+          <img src="WhatsApp Image 2026-01-27 at 3.21.04 AM (1).jpeg" class="heart-clip" alt="us">
+        </div>
+      </div>
+
+      <!--
+        ✏️ EDIT: Change the caption beneath the heart photo.
+      -->
+      <p class="photo-caption vis" id="pc">
+        You are my favourite person,<br>
+       I love your everything my dear pibble.
+      </p>
+
+    </section>
+
+    <!-- ══ QUESTION SECTION ══ -->
+    <section id="question">
+
+      <div class="polaroid-zone left"  id="pz-q-l"></div>
+      <div class="polaroid-zone right" id="pz-q-r"></div>
+
+      <!--
+        ✏️ EDIT: Change the eyebrow text, the main question title.
+      -->
+      <p class="q-eyebrow" id="qe">i have one very important question…</p>
+
+      <h2 class="q-title" id="qt">
+        Will you be my<br><em>Valentine?</em>
+      </h2>
+
+      <div class="q-hearts-row" id="qhr">
+        <span>💗</span><span>💕</span><span>💖</span>
+      </div>
+
+      <div class="btn-row" id="btnRow">
+        <!--
+          ✏️ EDIT: Change button labels if you want.
+        -->
+        <button class="btn-yes" id="btnYes">Yes, of course! 💖</button>
+        <button class="btn-no"  id="btnNo">No...</button>
+      </div>
+
+    </section>
+
+  </div><!-- /page -->
+
+  <!-- ══ CELEBRATION OVERLAY (shows when she clicks Yes) ══ -->
+  <!--
+    ✏️ EDIT: Change ANY of the text inside here — eyebrow, title, subtitle, message.
+  -->
+  <div id="celebration">
+    <p class="cel-eyebrow">she said yes!! 🎉</p>
+    <div class="cel-big-heart">💖</div>
+    <h2 class="cel-title">I love<br><em>you!</em></h2>
+    <p class="cel-subtitle">Happy Valentine's Day 🌹</p>
+    <div class="cel-divider"></div>
+    <p class="cel-msg">
+     YASSSSS LETS GOOOOOOO IM UR VALENTINEEEEEEEEE<br>
+      მიყვარხარ ძალიან ჩემო ბაო ბეი<br>
+      💕
+    </p>
+    <div class="cel-hearts-row">
+      <span>💗</span><span>💕</span><span>💖</span><span>🌹</span>
+    </div>
+    <button class="cel-back" onclick="closeCelebration()">↩ go back</button>
+  </div>
+
+  <!-- Toast that shows when she tries to click "No" -->
+  <div id="no-toast">nope, not an option! 😄</div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
